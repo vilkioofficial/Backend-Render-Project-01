@@ -1,0 +1,7 @@
+fastapi==0.95.2
+uvicorn[standard]==0.22.0
+python-dotenv==1.0.0
+# If you plan to use Redis for persistence, use the official redis client (async support)
+redis>=4.6.0
+# websockets is not required explicitly because uvicorn pulls it, but you can include it:
+websockets>=11.0.3
